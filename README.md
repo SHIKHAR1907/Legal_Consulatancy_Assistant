@@ -8,12 +8,16 @@ Compliance Support – Helping companies follow laws such as tax, labor, corpora
 Case File Management – Organizing client records, evidence, court dates, and legal documents.
 Client Communication – Scheduling meetings, collecting required documents, and sharing updates.
 Risk Analysis – Identifying possible legal risks in contracts or business decisions.
+
+
 Skills needed:
 Knowledge of Law and legal procedures
 Research and analytical skills
 Attention to detail
 Communication and drafting skills
 Familiarity with tools like Microsoft Word, Microsoft Excel, and legal databases
+
+
 Where they work:
 Law firms
 Corporate legal departments
